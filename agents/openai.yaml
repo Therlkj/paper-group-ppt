@@ -1,0 +1,4 @@
+interface:
+  display_name: "学术汇报 PPT"
+  short_description: "制作和修改论文精读、文献综述与研究进展 PPT，逐页讲清方法和证据。"
+  default_prompt: "请用 $paper-group-ppt 将这些研究材料整理成适合初学者的学术汇报 PPT，讲清研究动机、方法、证据和局限，并附逐页演讲备注。"
